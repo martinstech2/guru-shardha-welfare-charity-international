@@ -5,6 +5,7 @@ import '@fontsource/newsreader/500.css';
 import '@fontsource-variable/dm-sans';
 import './globals.css';
 import './brand.generated.css';
+import './visual-v4.css';
 import Header from '../components/Header';
 import { Footer } from '../components/Shared';
 import { baseUrl,organization,email,logo,phones } from '../lib/site';

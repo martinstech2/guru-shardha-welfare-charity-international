@@ -1,2 +1,2 @@
-/* Replaced by scripts/prepare-assets.mjs using the official logo. Neutral development fallback only. */
-:root{--logo-dominant:#404040;--brand:#333333;--brand-deep:#202020;--accent:#777777;--accent-dark:#333333;--paper:#f7f7f7;--soft:#ededed;--line:#d6d6d6}
+/* Official logo colours measured in the successful V3 build. Recomputed on every build. */
+:root{--logo-dominant:#6cb355;--brand:#437035;--brand-deep:#1c2a1c;--accent:#e15921;--accent-dark:#aa4319;--paper:#f7fbf6;--soft:#edf6eb;--line:#dcedd6}

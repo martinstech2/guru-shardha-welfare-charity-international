@@ -1,0 +1,32 @@
+name: V4 preview quality
+on:
+  push:
+    branches: [redesign/visual-review-v4]
+    paths-ignore: ['scripts/visual-reference-audit.mjs','.github/workflows/design-audit.yml']
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npm run build
+      - run: npm run typecheck
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - run: node scripts/capture-v4.mjs
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v4-visual-review
+          path: |
+            test-results/
+            playwright-report/
+            public/media/image-audit.json
+          if-no-files-found: warn
