@@ -1,3 +1,6 @@
 'use client';
-import { motion,useReducedMotion } from 'framer-motion';
-export function Reveal({children,className=''}:{children:React.ReactNode;className?:string}){const reduced=useReducedMotion();return <motion.div className={className} initial={false} whileInView={reduced?undefined:{y:[8,0]}} viewport={{once:true,amount:.15}} transition={{duration:.45,ease:'easeOut'}}>{children}</motion.div>}
+import {motion,useReducedMotion} from 'framer-motion';
+export function Reveal({children,className='',delay=0}:{children:React.ReactNode;className?:string;delay?:number}){
+ const reduced=useReducedMotion();
+ return <motion.div className={className} initial={false} whileInView={reduced?undefined:{y:[18,0],opacity:[.72,1]}} viewport={{once:true,amount:.18}} transition={{duration:.7,delay,ease:[.22,1,.36,1]}}>{children}</motion.div>
+}

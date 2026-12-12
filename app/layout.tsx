@@ -1,4 +1,7 @@
 import type { Metadata } from 'next';
+import '@fontsource-variable/fraunces';
+import '@fontsource-variable/fraunces/wght-italic.css';
+import '@fontsource-variable/manrope';
 import './globals.css';
 import Header from '../components/Header';
 import { Footer } from '../components/Shared';

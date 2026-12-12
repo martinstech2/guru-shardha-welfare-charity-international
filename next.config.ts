@@ -4,6 +4,7 @@ const config: NextConfig = {
   images: { remotePatterns: [
     { protocol:'https', hostname:'gurushardhawelfarecharity.com', pathname:'/wp-content/uploads/**' },
     { protocol:'https', hostname:'i0.wp.com', pathname:'/gurushardhawelfarecharity.com/wp-content/uploads/**' },
+    { protocol:'https', hostname:'images.pexels.com', pathname:'/photos/**' },
     { protocol:'https', hostname:'images.unsplash.com', pathname:'/photo-*' }
   ], qualities:[75,85] },
   async headers(){return [{source:'/:path*',headers:[
