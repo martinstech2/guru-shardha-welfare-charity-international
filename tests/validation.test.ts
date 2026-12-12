@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateContact,isSameOrigin} from '../lib/validation.ts';
+const valid={name:'Test Person',email:'person@example.com',phone:'+1 403 555 0101',subject:'General inquiry',message:'A valid inquiry for the team.',token:'test-token'};
+test('accepts a valid request',()=>assert.equal(validateContact(valid).ok,true));
+test('phone is optional',()=>assert.equal(validateContact({...valid,phone:''}).ok,true));
+test('rejects malformed or missing email',()=>{for(const email of ['','invalid','a@b','x@example.com\nInjected: test'])assert.equal(validateContact({...valid,email}).ok,false)});
+test('rejects empty/too short/oversize fields',()=>{for(const data of [{name:''},{subject:'a'},{message:'short'},{message:'a'.repeat(3001)},{name:'a'.repeat(101)}])assert.equal(validateContact({...valid,...data}).ok,false)});
+test('rejects missing or oversize spam token',()=>{for(const token of ['', 'x'.repeat(2049)])assert.equal(validateContact({...valid,token}).ok,false)});
+test('rejects honeypot',()=>assert.equal(validateContact({...valid,website:'bot'}).ok,false));
+test('rejects newline injection in email subject',()=>assert.equal(validateContact({...valid,subject:'Hello\r\nBcc: x@y.com'}).ok,false));
+test('rejects nonobjects and arrays',()=>{for(const x of [null,[],123,'a'])assert.equal(validateContact(x).ok,false)});
+test('allows only the same request origin',()=>{assert.equal(isSameOrigin('https://test.vercel.app','https://test.vercel.app/api/contact'),true);assert.equal(isSameOrigin('https://elsewhere.example','https://test.vercel.app/api/contact'),false);assert.equal(isSameOrigin(null,'https://test.vercel.app/api/contact'),false);assert.equal(isSameOrigin('not a url','https://test.vercel.app/api/contact'),false)});

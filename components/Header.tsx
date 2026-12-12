@@ -1,0 +1,9 @@
+'use client';
+import Link from 'next/link';
+import Image from 'next/image';
+import { usePathname } from 'next/navigation';
+import { useEffect,useState } from 'react';
+import { ArrowUpRight, Menu, X } from 'lucide-react';
+import { email,links,logo,organization } from '../lib/site';
+export function Brand(){const [failed,setFailed]=useState(false);return <Link href="/" className="brand" aria-label={organization+' home'}>{!failed&&<Image src={logo} alt="" width={65} height={65} className="brand-logo" onError={()=>setFailed(true)} unoptimized/>}<span>Guru Shardha<span>Welfare Charity International</span></span></Link>}
+export default function Header(){const path=usePathname();const [open,setOpen]=useState(false);useEffect(()=>{setOpen(false)},[path]);useEffect(()=>{if(!open)return;const escape=(e:KeyboardEvent)=>{if(e.key==='Escape')setOpen(false)};window.addEventListener('keydown',escape);return()=>window.removeEventListener('keydown',escape)},[open]);return <header className="header"><div className="topline"><div className="shell flex items-center justify-between gap-3"><span>People · Opportunity · Community</span><a href={'mailto:'+email}>{email}</a></div></div><div className="shell nav-wrap"><Brand/><nav id="site-navigation" aria-label="Main navigation" className={open?'nav open':'nav'}>{links.map(l=>{const active=l.href==='/'?path==='/':path.startsWith(l.href);return <Link key={l.href} href={l.href} aria-current={active?'page':undefined} onClick={()=>setOpen(false)}>{l.label}</Link>})}</nav><Link href="/contact-us?subject=Community%20involvement#inquiry" className="button small desktop-cta">Get involved <ArrowUpRight size={15}/></Link><button type="button" className="mobile-toggle" aria-label={open?'Close navigation':'Open navigation'} aria-expanded={open} aria-controls="site-navigation" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></div></header>}
