@@ -11,9 +11,14 @@ async function imageBytes(url){
  if(!response.ok)throw new Error('HTTP '+response.status);
  const bytes=Buffer.from(await response.arrayBuffer());
  if(bytes.length<1000||bytes.length>20000000)throw new Error('Unexpected size '+bytes.length);
- const meta=await sharp(bytes).metadata();if(!meta.width||!meta.height||!['png','webp','jpeg','avif','gif','tiff'].includes(meta.format))throw new Error('Invalid image');
+ const meta=await sharp(bytes).metadata();const supported=['png','webp','jpeg','avif','gif','tiff'].includes(meta.format)||(meta.format==='heif'&&meta.compression==='av1');if(!meta.width||!meta.height||!supported)throw new Error('Unsupported image decoder '+String(meta.format)+' compression '+String(meta.compression)+' dimensions '+meta.width+'x'+meta.height);
  return {bytes,meta};
  }catch(e){last=e;await new Promise(r=>setTimeout(r,350*(attempt+1)))}}throw new Error(url+' '+last);
+}
+async function photoBytes(photo){
+ const original=new URL(photo.url);
+ const jpeg=new URL(original);jpeg.searchParams.delete('auto');jpeg.searchParams.set('fm','jpg');
+ try{return await imageBytes(original.href)}catch(e){console.warn('Retrying photo as JPEG',photo.id,String(e));return await imageBytes(jpeg.href)}
 }
 let logo;for(const src of logoSources){try{logo=await imageBytes(src);console.log('OFFICIAL_LOGO_SOURCE',src,logo.meta.width,logo.meta.height);break}catch(e){console.warn('Logo source unavailable',String(e))}}
 if(!logo)throw new Error('Official logo could not be obtained; refusing to invent a brand palette.');
@@ -39,11 +44,9 @@ console.log('BRAND_PALETTE',JSON.stringify(colors));
 console.log('LOGO_PRIMARY_CONTRAST',contrast(primary,[255,255,255]).toFixed(2));
 await writeFile('app/brand.generated.css',':root{--logo-dominant:'+colors.logoDominant+';--brand:'+colors.primary+';--brand-deep:'+colors.deep+';--accent:'+colors.accent+';--accent-dark:'+colors.accentDark+';--paper:'+colors.paper+';--soft:'+colors.soft+';--line:'+colors.line+';}\n');
 await writeFile('public/media/brand-palette.json',JSON.stringify(colors,null,2));
-const preview=await sharp(logo.bytes).resize({width:144,height:144,fit:'inside'}).png({palette:true,colours:48}).toBuffer();
-console.log('OFFICIAL_LOGO_THUMBNAIL_BASE64 '+preview.toString('base64'));
 const entries=Object.entries(manifest);if(new Set(entries.map(([,p])=>p.id)).size!==entries.length)throw Error('Duplicate photography IDs');
 const audit=[];
-for(let i=0;i<entries.length;i+=5){await Promise.all(entries.slice(i,i+5).map(async ([key,p])=>{const {bytes,meta}=await imageBytes(p.url);if(meta.width<700||meta.height<450)throw new Error('Photo too small '+key+' '+meta.width+'x'+meta.height);const out=await sharp(bytes).rotate().resize({width:key==='hero'?2100:1440,height:key==='hero'?1600:1440,fit:'inside',withoutEnlargement:true}).webp({quality:82}).toBuffer();await writeFile('public/media/'+key+'.webp',out);const final=await sharp(out).metadata();const record={key,id:p.id,width:final.width,height:final.height,bytes:out.length,sha256:createHash('sha256').update(out).digest('hex'),source:p.source};audit.push(record);console.log('PHOTO_OK',key,p.id,final.width+'x'+final.height,out.length);}));}
+for(let i=0;i<entries.length;i+=5){await Promise.all(entries.slice(i,i+5).map(async ([key,p])=>{const {bytes,meta}=await photoBytes(p);if(meta.width<700||meta.height<450)throw new Error('Photo too small '+key+' '+meta.width+'x'+meta.height);const out=await sharp(bytes).rotate().resize({width:key==='hero'?2100:1440,height:key==='hero'?1600:1440,fit:'inside',withoutEnlargement:true}).webp({quality:82}).toBuffer();await writeFile('public/media/'+key+'.webp',out);const final=await sharp(out).metadata();const record={key,id:p.id,width:final.width,height:final.height,bytes:out.length,sha256:createHash('sha256').update(out).digest('hex'),source:p.source};audit.push(record);console.log('PHOTO_OK',key,p.id,final.width+'x'+final.height,out.length);}));}
 if(new Set(audit.map(a=>a.sha256)).size!==audit.length)throw Error('Duplicate photo bytes');
 await writeFile('public/media/image-audit.json',JSON.stringify(audit.sort((a,b)=>a.key.localeCompare(b.key)),null,2));
 console.log('ASSET_AUDIT_PASS',audit.length+' unique photos, official logo and contrast-checked palette');
