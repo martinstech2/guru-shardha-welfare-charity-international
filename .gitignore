@@ -7,3 +7,8 @@ coverage/
 .vercel/
 *.tsbuildinfo
 .DS_Store
+
+# Generated assets (rebuilt from approved sources)
+/public/media/
+/playwright-report/
+/test-results/

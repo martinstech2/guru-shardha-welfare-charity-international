@@ -5,7 +5,7 @@ export const email = 'info@gurushardhawelfarecharity.com';
 export const phones = [{label:'+1 403-975-0417',href:'tel:+14039750417'},{label:'+1 403-463-0301',href:'tel:+14034630301'},{label:'+1 587-443-6598',href:'tel:+15874436598'},{label:'+1 844-528-0110',href:'tel:+18445280110'}];
 export const cities = ['Mississauga, Canada','Regina, Canada','Vancouver, Canada','Calgary, Canada'];
 export const links = [{label:'Home',href:'/'},{label:'About Us',href:'/about-us'},{label:'Blogs',href:'/blogs'},{label:'Partners',href:'/partners'},{label:'Contact Us',href:'/contact-us'}];
-export const logo = 'https://gurushardhawelfarecharity.com/wp-content/uploads/2026/01/cropped-Guru_shardha_logo__1_-removebg-preview.png';
+export const logo = '/media/official-logo.png';
 export const photos = {
  hero:photoUrl('hero'), intro:photoUrl('intro'), learning:photoUrl('approach'),
  story:photoUrl('blogCommunity'), career:photoUrl('blogSkills'), interview:photoUrl('blogInterview'), training:photoUrl('blogLearning'),
