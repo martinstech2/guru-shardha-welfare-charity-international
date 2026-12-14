@@ -1,0 +1,19 @@
+name: International venture source audit
+on:
+  push:
+    branches: [feature/international-business-positioning]
+    paths: ['scripts/audit-venture-media.mjs','.github/workflows/international-source-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/audit-venture-media.mjs
