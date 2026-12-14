@@ -1,5 +1,5 @@
-import { BlogGrid } from '../../components/BlogGrid';
-import { PageHero } from '../../components/Shared';
-import { metadata as pageMetadata } from '../../lib/site';
-export const metadata=pageMetadata('Blogs','Read practical insights on community support, education and career readiness.','/blogs');
-export default function Blogs(){return <><PageHero tag="Blogs" title="Ideas that help communities grow." description="Thoughtful perspectives on opportunity, community wellbeing, education and preparing for the world of work."/><section className="section journal-section"><div className="shell"><BlogGrid/></div></section></>}
+import {PageHero,ContactBand,ButtonLink,Eyebrow} from '../../components/Shared';
+import {organization,venture,relationship,ventureUrl,metadata as pageMetadata} from '../../lib/site';
+import {ArrowUpRight} from 'lucide-react';
+export const metadata=pageMetadata('Blogs & organizational updates','Official business and organizational updates from '+organization+'.','/blogs');
+export default function Blogs(){return <><PageHero tag="Blogs" title="Business and organizational updates." description="This space is reserved for confirmed information about our business sectors and organizational activities."/><section className="section"><div className="shell journal-empty"><div><Eyebrow>International organization</Eyebrow><h2>No business updates have been published yet.</h2><p>Explore our confirmed business areas and organizational structure while we prepare verified content for this section.</p><ButtonLink href="/about-us">Learn about our business sectors</ButtonLink></div><div className="participation"><Eyebrow>Our charitable venture</Eyebrow><h3>{venture}</h3><p>{relationship} For its existing community-related articles and program information, visit its own website.</p><a href={ventureUrl} className="button" target="_blank" rel="noopener noreferrer">Visit the venture website <ArrowUpRight size={16}/></a></div></div></section><ContactBand/></>}

@@ -3,7 +3,7 @@ import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 const manifest=JSON.parse(await readFile('content/photography.json','utf8'));
 const original='https://gurushardhawelfarecharity.com/wp-content/uploads/2026/01/cropped-Guru_shardha_logo__1_-removebg-preview.png';
-const logoSources=[original,'https://i0.wp.com/gurushardhawelfarecharity.com/wp-content/uploads/2026/01/cropped-Guru_shardha_logo__1_-removebg-preview.png','https://guru-shardha-welfare-charity-intern.vercel.app/_next/image?url='+encodeURIComponent(original)+'&w=384&q=85'];
+const logoSources=[original,'https://guru-shardha-welfare-charity-intern.vercel.app/media/official-logo.png','https://i0.wp.com/gurushardhawelfarecharity.com/wp-content/uploads/2026/01/cropped-Guru_shardha_logo__1_-removebg-preview.png','https://guru-shardha-welfare-charity-intern.vercel.app/_next/image?url='+encodeURIComponent(original)+'&w=384&q=85'];
 await mkdir('public/media',{recursive:true});
 async function imageBytes(url){
  let last;for(let attempt=0;attempt<3;attempt++){try{

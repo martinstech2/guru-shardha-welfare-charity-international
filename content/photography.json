@@ -1,77 +1,85 @@
 {
   "hero": {
-    "id": 6995201,
-    "alt": "Adults sorting food donations into containers at a community centre",
-    "credit": "Julia M Cameron",
-    "source": "https://www.pexels.com/photo/volunteers-preparing-donations-6995201/",
-    "focus": "50% 48%",
-    "url": "https://images.pexels.com/photos/6995201/pexels-photo-6995201.jpeg?auto=compress&cs=tinysrgb&w=2200"
-  },
-  "intro": {
-    "id": 6994963,
-    "alt": "Volunteers sorting clothes and food at a donation centre",
-    "credit": "Julia M Cameron",
-    "source": "https://www.pexels.com/photo/people-sorting-donations-6994963/",
-    "focus": "50% 48%",
-    "url": "https://images.pexels.com/photos/6994963/pexels-photo-6994963.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "wellbeing": {
-    "id": 3958465,
-    "alt": "Two people in a quiet, supportive conversation",
-    "credit": "Polina Zimmerman",
-    "source": "https://www.pexels.com/photo/woman-listening-to-therapist-3958465/",
-    "focus": "51% 48%",
-    "url": "https://images.pexels.com/photos/3958465/pexels-photo-3958465.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "youth": {
-    "id": 5212354,
-    "alt": "A teacher working individually with children in a classroom",
-    "credit": "Max Fischer",
-    "source": "https://www.pexels.com/photo/teacher-helping-a-student-5212354/",
-    "focus": "50% 45%",
-    "url": "https://images.pexels.com/photos/5212354/pexels-photo-5212354.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "education": {
-    "id": 33714896,
-    "alt": "Adults attending an indoor educational workshop",
-    "credit": "Matheus Bertelli",
-    "source": "https://www.pexels.com/photo/diverse-group-attending-indoor-workshop-33714896/",
-    "focus": "50% 45%",
-    "url": "https://images.pexels.com/photos/33714896/pexels-photo-33714896.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "employment": {
-    "id": 5439376,
-    "alt": "Two people talking and reviewing papers during a job interview",
-    "credit": "Tima Miroshnichenko",
-    "source": "https://www.pexels.com/photo/businessman-looking-at-papers-5439376/",
+    "id": 15595843,
+    "alt": "Cargo truck travelling along a highway",
+    "credit": "Boris Hamer",
+    "source": "https://www.pexels.com/photo/a-truck-on-an-expressway-15595843/",
     "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/5439376/pexels-photo-5439376.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    "url": "https://images.pexels.com/photos/15595843/pexels-photo-15595843.jpeg?auto=compress&cs=tinysrgb&w=2200"
   },
-  "family": {
-    "id": 6590933,
-    "alt": "Hands passing a box of fresh groceries during a community food distribution",
-    "credit": "cottonbro studio",
-    "source": "https://www.pexels.com/photo/vegetables-cabbage-faceless-fruits-6590933/",
-    "focus": "50% 53%",
-    "url": "https://images.pexels.com/photos/6590933/pexels-photo-6590933.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "volunteer": {
-    "id": 39037908,
-    "alt": "Volunteers working together to collect litter in a park",
-    "credit": "Galib Rahman Nadim",
-    "source": "https://www.pexels.com/photo/volunteers-cleaning-up-litter-in-a-park-39037908/",
+  "heroFood": {
+    "id": 5953737,
+    "alt": "Worker in protective clothing handling food production equipment",
+    "credit": "Anna Shvets",
+    "source": "https://www.pexels.com/photo/man-at-work-in-cheese-manufacturing-5953737/",
     "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/39037908/pexels-photo-39037908.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    "url": "https://images.pexels.com/photos/5953737/pexels-photo-5953737.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
-  "impact": {
-    "id": 6646867,
-    "alt": "Volunteers passing boxes of donated supplies to each other",
-    "credit": "RDNE Stock project",
-    "source": "https://www.pexels.com/photo/volunteers-passing-boxes-to-each-other-6646867/",
+  "heroApparel": {
+    "id": 17710109,
+    "alt": "Rows of industrial sewing machines in a textile workshop",
+    "credit": "Cemrecan Yurtman",
+    "source": "https://www.pexels.com/photo/sewing-machines-17710109/",
     "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/6646867/pexels-photo-6646867.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    "url": "https://images.pexels.com/photos/17710109/pexels-photo-17710109.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
-  "about": {
+  "food": {
+    "id": 5953687,
+    "alt": "Food production worker processing food in a dairy facility",
+    "credit": "Anna Shvets",
+    "source": "https://www.pexels.com/photo/woman-in-uniform-working-on-food-industry-factory-5953687/",
+    "focus": "50% 50%",
+    "url": "https://images.pexels.com/photos/5953687/pexels-photo-5953687.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  "transport": {
+    "id": 2449454,
+    "alt": "Commercial semi-trailer truck at an industrial loading dock",
+    "credit": "Craig Adderley",
+    "source": "https://www.pexels.com/photo/white-freight-truck-close-up-photography-2449454/",
+    "focus": "50% 50%",
+    "url": "https://images.pexels.com/photos/2449454/pexels-photo-2449454.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  "apparel": {
+    "id": 31030993,
+    "alt": "Garment worker operating an industrial sewing machine",
+    "credit": "EqualStock IN",
+    "source": "https://www.pexels.com/photo/textile-worker-operating-sewing-machine-in-factory-31030993/",
+    "focus": "50% 50%",
+    "url": "https://images.pexels.com/photos/31030993/pexels-photo-31030993.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  "aboutFood": {
+    "id": 5953759,
+    "alt": "Food processing equipment operated by a worker in protective clothing",
+    "credit": "Anna Shvets",
+    "source": "https://www.pexels.com/photo/woman-in-uniform-working-in-food-industry-5953759/",
+    "focus": "50% 50%",
+    "url": "https://images.pexels.com/photos/5953759/pexels-photo-5953759.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  "aboutTransport": {
+    "id": 29786116,
+    "alt": "Delivery truck at a warehouse distribution dock",
+    "credit": "Juan R. Real",
+    "source": "https://www.pexels.com/photo/warehouse-with-delivery-truck-exiting-the-loading-dock-29786116/",
+    "focus": "50% 50%",
+    "url": "https://images.pexels.com/photos/29786116/pexels-photo-29786116.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  "aboutApparel": {
+    "id": 31090812,
+    "alt": "Close view of workers using industrial textile machinery",
+    "credit": "EqualStock IN",
+    "source": "https://www.pexels.com/photo/textile-factory-workers-operating-machinery-31090812/",
+    "focus": "50% 50%",
+    "url": "https://images.pexels.com/photos/31090812/pexels-photo-31090812.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  "partners": {
+    "id": 5953801,
+    "alt": "Worker using food manufacturing equipment in a production environment",
+    "credit": "Anna Shvets",
+    "source": "https://www.pexels.com/photo/man-working-at-cheese-factory-5953801/",
+    "focus": "50% 50%",
+    "url": "https://images.pexels.com/photos/5953801/pexels-photo-5953801.jpeg?auto=compress&cs=tinysrgb&w=1600"
+  },
+  "venture": {
     "id": 7156163,
     "alt": "Three volunteers organizing food and clothing donations",
     "credit": "Gustavo Fring",
@@ -79,92 +87,12 @@
     "focus": "50% 48%",
     "url": "https://images.pexels.com/photos/7156163/pexels-photo-7156163.jpeg?auto=compress&cs=tinysrgb&w=1600"
   },
-  "story": {
+  "ventureAbout": {
     "id": 6590928,
     "alt": "Three people sorting food donations into boxes",
     "credit": "cottonbro studio",
     "source": "https://www.pexels.com/photo/people-preparing-food-rations-in-the-box-6590928/",
     "focus": "50% 50%",
     "url": "https://images.pexels.com/photos/6590928/pexels-photo-6590928.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "approach": {
-    "id": 20184571,
-    "alt": "A group of adults listening during a learning session",
-    "credit": "Matheus Bertelli",
-    "source": "https://www.pexels.com/photo/people-during-course-20184571/",
-    "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/20184571/pexels-photo-20184571.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "partners": {
-    "id": 7156169,
-    "alt": "A group of volunteers working together to organize essential supplies",
-    "credit": "Gustavo Fring",
-    "source": "https://www.pexels.com/photo/group-of-volunteers-doing-an-inventory-7156169/",
-    "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/7156169/pexels-photo-7156169.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "blogCommunity": {
-    "id": 34612589,
-    "alt": "Volunteers organizing canned goods at an outdoor food drive",
-    "credit": "Caleb Oquendo",
-    "source": "https://www.pexels.com/photo/community-food-drive-distributing-canned-goods-34612589/",
-    "focus": "50% 48%",
-    "url": "https://images.pexels.com/photos/34612589/pexels-photo-34612589.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "blogSkills": {
-    "id": 5306450,
-    "alt": "Learners studying and taking notes together in a library",
-    "credit": "Antoni Shkraba",
-    "source": "https://www.pexels.com/photo/students-doing-their-classwork-together-5306450/",
-    "focus": "50% 48%",
-    "url": "https://images.pexels.com/photos/5306450/pexels-photo-5306450.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "blogInterview": {
-    "id": 5439157,
-    "alt": "Two candidates in conversation during an interview",
-    "credit": "Tima Miroshnichenko",
-    "source": "https://www.pexels.com/photo/candidate-having-an-interview-5439157/",
-    "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/5439157/pexels-photo-5439157.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "blogLearning": {
-    "id": 8199160,
-    "alt": "College students studying with laptops and books",
-    "credit": "Yan Krukau",
-    "source": "https://www.pexels.com/photo/people-sitting-at-a-classroom-8199160/",
-    "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/8199160/pexels-photo-8199160.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "articleCommunity": {
-    "id": 7156189,
-    "alt": "A group organizing donated clothing in boxes",
-    "credit": "Gustavo Fring",
-    "source": "https://www.pexels.com/photo/volunteers-packing-up-donations-7156189/",
-    "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/7156189/pexels-photo-7156189.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "articleSkills": {
-    "id": 33714902,
-    "alt": "An audience listening to a workshop speaker",
-    "credit": "Matheus Bertelli",
-    "source": "https://www.pexels.com/photo/engaged-audience-at-indoor-workshop-33714902/",
-    "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/33714902/pexels-photo-33714902.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "articleInterview": {
-    "id": 5439449,
-    "alt": "A recruiter reviewing documents during an interview",
-    "credit": "Tima Miroshnichenko",
-    "source": "https://www.pexels.com/photo/man-reading-a-contract-5439449/",
-    "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/5439449/pexels-photo-5439449.jpeg?auto=compress&cs=tinysrgb&w=1600"
-  },
-  "articleLearning": {
-    "id": 29180875,
-    "alt": "Adults participating in a learning workshop",
-    "credit": "Miguel González",
-    "source": "https://www.pexels.com/photo/people-attentively-listening-at-a-workshop-29180875/",
-    "focus": "50% 50%",
-    "url": "https://images.pexels.com/photos/29180875/pexels-photo-29180875.jpeg?auto=compress&cs=tinysrgb&w=1600"
   }
 }
